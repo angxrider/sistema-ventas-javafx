@@ -6,3 +6,4 @@ Proyecto de escritorio desarrollado en Java y JavaFX con arquitectura DAO y cone
 - **Administrador:** Acceso total a módulos, reportes y eliminación de registros.
 - **Vendedor:** Gestión de ventas, clientes y consulta de productos.
 - **Almacenista / Operador:** Control de inventario, compras y proveedores.
+## Tecnologias: Java, JavaFX y MySQL
